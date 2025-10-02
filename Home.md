@@ -1,1 +1,1 @@
-Welcome to the proyecto_gestion_1 wiki!
+¡Bienvenidos a la wiki del Proyecto formativo Gestión Documental 1!

@@ -1,16 +1,19 @@
 # Diagramas Generales
 
 ## Diagrama funcional
+![image]()
 
 ## Diagrama de componentes
+![image]()
 
 ## Diagrama de despliegue
 ![image](https://github.com/Sebastian18131/proyecto_gestion_1/blob/cd34d2a6bd56f234448f1626ea6b6ae6aa7f3ff8/Diagrama%20de%20despliegue1.drawio.png)
 
 ## Diagrama de clases
-
+![image](https://github.com/Sebastian18131/proyecto_gestion_1/blob/cd34d2a6bd56f234448f1626ea6b6ae6aa7f3ff8/diagrama_clase1.drawio.png)
 
 ## Diagrama de navegación
+![image]()
 
 ## Estilo Arquitectónico
 
